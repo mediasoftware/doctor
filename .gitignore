@@ -1,0 +1,8 @@
+node_modules/
+uploads/
+videos/
+*.zip
+*.mp4
+*.psd
+*.sql
+*.wpress
